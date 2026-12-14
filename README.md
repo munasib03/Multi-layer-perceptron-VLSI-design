@@ -13,7 +13,7 @@ The design library is named **ECE555** and targets a FinFET technology with the 
 | Parameter | Value |
 |-----------|-------|
 | Gate length (L) | 20 nm |
-| Min fin width (nfin=1) | 27 nm |
+| Min fin width (nfin=1) | 7 nm |
 | Technology | FinFET (nmos_rvt / pmos_rvt, nmos_lvt / pmos_lvt) |
 | Supply (VDD) | Nominal FinFET supply |
 
